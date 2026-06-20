@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[NAMA_KAMU] — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="cursor-glow"></div>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">[<span>NAMA_KAMU</span>]</div>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#experience">experience</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#hobbies">hobi</a></li>
+      <li><a href="#stack">stack</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+
+  <!-- FOTO PROFIL: ganti src di bawah jadi "assets/foto-kamu.jpg"
+       lalu taruh file fotonya di folder assets/.
+       Selama belum diganti, ini bakal nampilin placeholder kotak HUD. -->
+  <div class="profile-photo-wrap hud-frame placeholder" id="hero-photo">
+    <div class="hud-corner-br"></div>
+    [FOTO KAMU<br>DI SINI]
+    <!-- Kalau udah ada foto, hapus baris "[FOTO KAMU DI SINI]" di atas
+         dan un-comment baris img di bawah ini:
+    <img id="profile-photo" src="assets/foto-kamu.jpg" alt="Foto profil">
+    -->
+  </div>
+
+  <div class="terminal"><span class="prompt">guest@portfolio</span>:~$ <span id="typed"></span><span class="cursor-blink"></span></div>
+  <h1 id="hero-title">Halo, gue <span>[NAMA_KAMU]</span></h1>
+  <p class="tagline" id="hero-tag">[TAGLINE] — Full-Stack Developer & Game Creator. Suka ngoding, ngulik project iseng, dan kadang ngajak AI kolaborasi biar makin gercep.</p>
+  <div class="hero-actions" id="hero-actions">
+    <a href="#projects" class="btn">Lihat Projects</a>
+    <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="eyebrow">// 01 — about</div>
+  <h2 class="sec-title">Tentang Gue</h2>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>[BIO_TEXT — ceritain singkat siapa lo, latar belakang, dan kenapa lo suka ngoding. Contoh: Gue suka eksplor dari web development sampai game scripting di Roblox. Sering iseng bikin project kecil pas waktu luang, dan terbuka pake AI tools buat mempercepat workflow tanpa ngorbanin pemahaman gue soal kodenya sendiri.]</p>
+    </div>
+    <div class="stat-block reveal hud-frame">
+      <div class="hud-corner-br"></div>
+      <div class="stat-cell"><div class="num">∞</div><div class="label">Project Gabut</div></div>
+      <div class="stat-cell"><div class="num">2+</div><div class="label">Bidang Dikuasai</div></div>
+      <div class="stat-cell"><div class="num">AI</div><div class="label">Coding Partner</div></div>
+      <div class="stat-cell"><div class="num">24/7</div><div class="label">Mode Belajar</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <div class="eyebrow">// 02 — experience & organisasi</div>
+  <h2 class="sec-title">Pengalaman</h2>
+  <div class="timeline-item reveal-left">
+    <div class="timeline-period">[KP_PERIODE]</div>
+    <div class="timeline-role">[KP_ROLE] <span class="timeline-tag">Kerja Praktik</span></div>
+    <div class="timeline-org">[KP_PERUSAHAAN]</div>
+    <div class="timeline-desc">[KP_DESC — jelasin singkat apa yang lo kerjain, tools yang dipake, dan hasil/dampaknya kalau ada.]</div>
+  </div>
+  <div class="timeline-item reveal-left">
+    <div class="timeline-period">[ORG_PERIODE]</div>
+    <div class="timeline-role">[ORG_ROLE] <span class="timeline-tag tag-org">Organisasi</span></div>
+    <div class="timeline-org">[ORG_NAMA — nama organisasi/komunitas/UKM kamu]</div>
+    <div class="timeline-desc">[ORG_DESC — jelasin peran kamu di organisasi ini, kegiatan apa yang dijalanin, dan pencapaian kalau ada.]</div>
+  </div>
+  <div class="timeline-item reveal-left">
+    <div class="timeline-period">Ongoing</div>
+    <div class="timeline-role">Independent Developer</div>
+    <div class="timeline-org">Self-driven projects</div>
+    <div class="timeline-desc">Aktif bikin project kecil di waktu luang, dari script Roblox sampai eksperimen web — sering kolaborasi sama AI buat mempercepat proses development.</div>
+  </div>
+</section>
+
+<!-- ================= FEATURED PROJECTS ================= -->
+<section id="projects">
+  <div class="eyebrow">// 03 — featured projects</div>
+  <h2 class="sec-title">Project Utama</h2>
+
+  <div class="project-card hud-frame reveal-left">
+    <div class="hud-corner-br"></div>
+    <div class="project-top">
+      <div class="project-title">Synced Dance Animation System</div>
+      <div class="project-tag">Roblox / Lua</div>
+    </div>
+    <div class="project-desc">
+      Fitur coordinated dance di Roblox yang bikin dua player bisa sinkron animasinya secara real-time. Termasuk perbaikan bug speed-sync, di mana perubahan kecepatan dari satu player (partner) gak ke-propagate ke player lain (follower) — diselesaikan lewat custom RemoteEvent dan logic server-client yang lebih solid.
+    </div>
+    <div class="project-stack">
+      <span class="stack-chip">Roblox Studio</span>
+      <span class="stack-chip">Lua</span>
+      <span class="stack-chip">RemoteEvents</span>
+      <span class="stack-chip">Real-time Sync</span>
+    </div>
+  </div>
+
+  <div class="project-card hud-frame reveal-right">
+    <div class="hud-corner-br"></div>
+    <div class="project-top">
+      <div class="project-title">[NAMA_PROJECT_WEB]</div>
+      <div class="project-tag">Web / App</div>
+    </div>
+    <div class="project-desc">
+      [DESKRIPSI_PROJECT_WEB — jelasin apa project-nya, masalah apa yang diselesaikan, dan fitur utamanya apa aja.]
+    </div>
+    <div class="project-stack">
+      <span class="stack-chip">[TECH_1]</span>
+      <span class="stack-chip">[TECH_2]</span>
+      <span class="stack-chip">[TECH_3]</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SIDE PROJECTS ================= -->
+<section id="lab">
+  <div class="eyebrow">// 04 — side projects / lab</div>
+  <h2 class="sec-title">Project Iseng Pas Gabut</h2>
+  <div class="side-grid">
+    <div class="side-card hud-frame reveal">
+      <div class="hud-corner-br"></div>
+      <div class="side-icon">[ 01 ]</div>
+      <h4>[Nama Project Kecil 1]</h4>
+      <p>[Deskripsi 1-2 kalimat aja, gak perlu panjang.]</p>
+    </div>
+    <div class="side-card hud-frame reveal">
+      <div class="hud-corner-br"></div>
+      <div class="side-icon">[ 02 ]</div>
+      <h4>[Nama Project Kecil 2]</h4>
+      <p>[Deskripsi 1-2 kalimat aja, gak perlu panjang.]</p>
+    </div>
+    <div class="side-card hud-frame reveal">
+      <div class="hud-corner-br"></div>
+      <div class="side-icon">[ 03 ]</div>
+      <h4>[Nama Project Kecil 3]</h4>
+      <p>[Deskripsi 1-2 kalimat aja, gak perlu panjang.]</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOBBIES ================= -->
+<section id="hobbies">
+  <div class="eyebrow">// 05 — hobi</div>
+  <h2 class="sec-title">Di Luar Ngoding</h2>
+  <div class="hobby-grid">
+
+    <div class="hobby-card hud-frame reveal-scale">
+      <div class="hud-corner-br"></div>
+      <div class="hobby-img-wrap placeholder">[FOTO/ICON<br>AI CODING]</div>
+      <div class="hobby-body">
+        <span class="hobby-label">Coding</span>
+        <h4>Ngoding Bareng AI</h4>
+        <p>Suka eksperimen pake AI buat bantu nulis & debug kode, tetep paham tiap baris yang jalan.</p>
+      </div>
+    </div>
+
+    <div class="hobby-card hud-frame reveal-scale">
+      <div class="hud-corner-br"></div>
+      <!-- Efek petir original (bukan gambar karakter) — kalau mau ganti pakai
+           foto/fan-art koleksi kamu sendiri, taruh di assets/ dan ganti
+           div di bawah ini jadi <img src="assets/nama-file.jpg">. -->
+      <div class="hobby-img-wrap lightning-fx">
+        <svg viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg">
+          <path class="bolt bolt-1" d="M55 6 L38 46 L54 46 L42 94 L82 40 L62 40 Z" />
+          <path class="bolt bolt-2" d="M86 18 L74 44 L86 44 L70 78 L98 38 L84 38 Z" />
+          <path class="bolt bolt-3" d="M28 30 L18 52 L28 52 L16 84 L42 48 L30 48 Z" />
+          <circle class="spark spark-1" cx="20" cy="20" r="1.6" />
+          <circle class="spark spark-2" cx="100" cy="60" r="1.4" />
+          <circle class="spark spark-3" cx="60" cy="14" r="1.2" />
+        </svg>
+      </div>
+      <div class="hobby-body">
+        <span class="hobby-label">Nonton Anime</span>
+        <h4>Hunter x Hunter — Killua</h4>
+        <p>Anime favorit, Killua jadi karakter paling related sama gaya berpikir cepat & strategis.</p>
+      </div>
+    </div>
+
+    <div class="hobby-card hud-frame reveal-scale">
+      <div class="hud-corner-br"></div>
+      <div class="hobby-img-wrap placeholder">[FOTO/ICON<br>ROBLOX STUDIO]</div>
+      <div class="hobby-body">
+        <span class="hobby-label">Game Dev</span>
+        <h4>Ngulik Roblox Studio</h4>
+        <p>Bikin script & mekanik game iseng-iseng, dari animasi sync sampai fitur kecil lainnya.</p>
+      </div>
+    </div>
+
+    <div class="hobby-card hud-frame reveal-scale">
+      <div class="hud-corner-br"></div>
+      <div class="hobby-img-wrap placeholder">[FOTO/ICON<br>BILLIARD]</div>
+      <div class="hobby-body">
+        <span class="hobby-label">Off-screen</span>
+        <h4>Main Billiard</h4>
+        <p>Cara nyantai sambil tetep ngasah fokus & strategi — beda medan, logika mirip.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= TECH STACK ================= -->
+<section id="stack">
+  <div class="eyebrow">// 06 — tech stack</div>
+  <h2 class="sec-title">Tools & Skill</h2>
+  <div class="stack-grid">
+    <div class="skill-row hud-frame reveal">
+      <div class="hud-corner-br"></div>
+      <div class="skill-row-top"><span>Lua / Roblox Studio</span><span class="lvl">85%</span></div>
+      <div class="skill-bar"><div class="skill-bar-fill" data-fill="85"></div></div>
+    </div>
+    <div class="skill-row hud-frame reveal">
+      <div class="hud-corner-br"></div>
+      <div class="skill-row-top"><span>JavaScript</span><span class="lvl">70%</span></div>
+      <div class="skill-bar"><div class="skill-bar-fill" data-fill="70"></div></div>
+    </div>
+    <div class="skill-row hud-frame reveal">
+      <div class="hud-corner-br"></div>
+      <div class="skill-row-top"><span>HTML / CSS</span><span class="lvl">75%</span></div>
+      <div class="skill-bar"><div class="skill-bar-fill" data-fill="75"></div></div>
+    </div>
+    <div class="skill-row hud-frame reveal">
+      <div class="hud-corner-br"></div>
+      <div class="skill-row-top"><span>AI-Assisted Coding</span><span class="lvl">90%</span></div>
+      <div class="skill-bar"><div class="skill-bar-fill" data-fill="90"></div></div>
+    </div>
+    <div class="skill-row hud-frame reveal">
+      <div class="hud-corner-br"></div>
+      <div class="skill-row-top"><span>Git / Version Control</span><span class="lvl">60%</span></div>
+      <div class="skill-bar"><div class="skill-bar-fill" data-fill="60"></div></div>
+    </div>
+    <div class="skill-row hud-frame reveal">
+      <div class="hud-corner-br"></div>
+      <div class="skill-row-top"><span>[Tool Lainnya]</span><span class="lvl">50%</span></div>
+      <div class="skill-bar"><div class="skill-bar-fill" data-fill="50"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="eyebrow">// 07 — contact</div>
+  <h2 class="sec-title">Hubungi Gue</h2>
+  <div class="contact-wrap hud-frame reveal">
+    <div class="hud-corner-br"></div>
+    <p>Lagi cari kolaborator, ada project bareng, atau cuma mau ngobrol soal dev & game? Gas hubungi gue lewat salah satu channel di bawah.</p>
+    <div class="contact-links">
+      <a href="mailto:[EMAIL_KAMU]">✉ Email</a>
+      <a href="[GITHUB_URL]" target="_blank" rel="noopener">GitHub</a>
+      <a href="[LINKEDIN_URL]" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  built by [NAMA_KAMU] · psst, coba tekan ↑ ↑ ↓ ↓ ← → ← → B A
+</footer>
+
+<div id="achievement">
+  <div class="ach-icon">🏆</div>
+  <div>
+    <div class="ach-title">ACHIEVEMENT UNLOCKED</div>
+    <div class="ach-desc">Konami Coder — lo nemuin easter egg-nya!</div>
+  </div>
+</div>
+
+<!-- tiap fitur JS dipisah filenya sendiri-sendiri -->
+<script src="js/cursor.js"></script>
+<script src="js/typing.js"></script>
+<script src="js/scroll-reveal.js"></script>
+<script src="js/skills.js"></script>
+<script src="js/konami.js"></script>
+
+</body>
+</html>
